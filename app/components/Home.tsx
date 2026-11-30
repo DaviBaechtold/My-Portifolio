@@ -140,7 +140,7 @@ const Home: React.FC<HomeProps> = () => {
                 <Box component="span" sx={{ color: 'primary.main' }}>string</Box> ={" "}
                 <Box component="span" sx={{ color: 'success.main' }}>"Davi Campos"</Box>;
                 {"\n"}
-                <Box component="span" sx={{ color: 'text.secondary' }}>// Computer Engineering Student, @Ahead</Box>
+                <Box component="span" sx={{ color: 'text.secondary' }}>// Full Stack Developer (Mid-level) @ BeLogic</Box>
                 {"\n"}
                 <Box component="span" sx={{ color: 'purple.main' }}>const</Box>{" "}
                 <Box component="span" sx={{ color: 'warning.main' }}>birthday</Box>:{" "}

@@ -11,7 +11,7 @@ const educations = [
   {
     degreeKey: "education.degree.computerEngineering",
     institution: "Pontifical Catholic University of Paraná (PUC-PR), Brazil",
-    duration: "2020 - 2026",
+    duration: "2020 - 2027",
     description: "",
   },
   {

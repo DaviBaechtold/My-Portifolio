@@ -62,7 +62,7 @@ const dictionaries: Record<Lang, Dict> = {
     "projects.title.raspscreen": "RaspScreen - Smart Printer Dashboard",
     "projects.title.stikerFoda": "Pinterest to WhatsApp Stickers",
     // Experience positions and durations
-    "experience.position.belogic": "Full Stack Developer (PJ)",
+    "experience.position.belogic": "Full Stack Developer (Mid-level, Contractor)",
     "experience.position.celepar": "IT Intern",
     "experience.position.thi": "Research Assistant",
     "experience.position.brf": "Software Engineer Intern",
@@ -154,7 +154,7 @@ const dictionaries: Record<Lang, Dict> = {
     "projects.title.raspscreen": "RaspScreen - Dashboard para Impressora 3D",
     "projects.title.stikerFoda": "Pinterest para Figurinhas WhatsApp",
     // Experience positions and durations
-    "experience.position.belogic": "Desenvolvedor Full Stack (PJ)",
+    "experience.position.belogic": "Desenvolvedor Full Stack Pleno (PJ)",
     "experience.position.celepar": "Estagiário de TI",
     "experience.position.thi": "Assistente de Pesquisa",
     "experience.position.brf": "Estagiário de Engenharia de Software",
@@ -246,7 +246,7 @@ const dictionaries: Record<Lang, Dict> = {
     "projects.title.raspscreen": "RaspScreen - Smart 3D-Drucker-Dashboard",
     "projects.title.stikerFoda": "Pinterest zu WhatsApp-Stickern",
     // Experience positions and durations
-    "experience.position.belogic": "Full Stack Developer (PJ)",
+    "experience.position.belogic": "Full-Stack-Entwickler (Mid-Level, Freiberufler)",
     "experience.position.celepar": "IT-Praktikant",
     "experience.position.thi": "Wissenschaftlicher Mitarbeiter",
     "experience.position.brf": "Software Engineering Praktikant",
