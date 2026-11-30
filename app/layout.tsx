@@ -3,7 +3,7 @@ import './globals.css'
 import { LanguageProvider } from './components/LanguageProvider'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://davicampos.dev'),
+  metadataBase: new URL('https://davi-campos.com'),
   title: {
     default: 'Davi Campos | Computer Engineer Portfolio',
     template: '%s | Davi Campos'
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     'Database Design',
     'Microsoft Technologies'
   ],
-  authors: [{ name: 'Davi Campos', url: 'https://davicampos.dev' }],
+  authors: [{ name: 'Davi Campos', url: 'https://davi-campos.com' }],
   creator: 'Davi Campos',
   publisher: 'Davi Campos',
   formatDetection: {
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://davicampos.dev',
+    url: 'https://davi-campos.com',
     title: 'Davi Campos | Full Stack Computer Engineer',
     description: 'Experienced Computer Engineer specializing in full-stack web development. Explore my projects, technical skills, and professional journey.',
     siteName: 'Davi Campos Portfolio',
@@ -87,7 +87,7 @@ export const metadata: Metadata = {
     'facebook:description': 'Experienced Computer Engineer specializing in full-stack web development. Explore my projects and professional journey.',
     'facebook:image': '/images/davi-share.jpg',
     'facebook:type': 'website',
-    'facebook:url': 'https://davicampos.dev',
+    'facebook:url': 'https://davi-campos.com',
 
     // Discord (for tech communities)
     'discord:title': 'Davi Campos | Computer Engineer',
@@ -138,10 +138,10 @@ export const metadata: Metadata = {
     'sharing:title': 'Davi Campos | Computer Engineer Portfolio',
     'sharing:description': 'Experienced Full Stack Developer specializing in .NET and React. View projects and professional experience.',
     'sharing:image': '/images/davi-share.jpg',
-    'sharing:url': 'https://davicampos.dev',
+    'sharing:url': 'https://davi-campos.com',
   },
   alternates: {
-    canonical: 'https://davicampos.dev',
+    canonical: 'https://davi-campos.com',
   },
   verification: {
     google: 'zdQFYxKVBv3AoLlMTfXFm3zBeftFUoFsqW9mZsvT3Xs', // Replace with your actual Google Search Console verification code
@@ -162,7 +162,7 @@ export default function RootLayout({
     "name": "Davi Campos",
     "jobTitle": "Computer Engineer",
     "description": "Experienced Computer Engineer and Python Developer specializing in full-stack web development",
-    "url": "https://davicampos.dev",
+    "url": "https://davi-campos.com",
     "sameAs": [
       "https://linkedin.com/in/davi-campos",
       "https://github.com/davi-campos",

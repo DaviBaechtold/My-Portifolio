@@ -7,7 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/private/', '/admin/'],
     },
-  sitemap: 'https://davicampos.dev/sitemap.xml',
-  host: 'https://davicampos.dev',
+  sitemap: 'https://davi-campos.com/sitemap.xml',
+  host: 'https://davi-campos.com',
   }
 }
