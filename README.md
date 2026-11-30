@@ -151,7 +151,7 @@ This project is open source and available under the [MIT License](LICENSE).
 - **Email:** davicampos2002@gmail.com
 - **LinkedIn:** [linkedin.com/in/davi-baechtold-campos](https://www.linkedin.com/in/davi-baechtold-campos-393037145/)
 - **GitHub:** [github.com/DaviBaechtold](https://github.com/DaviBaechtold)
-- **Website:** [davicampos.dev](https://davicampos.dev)
+- **Website:** [davi-campos.com](https://davi-campos.com)
 
 ---
 
